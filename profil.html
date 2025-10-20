@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toko Sembako Murah - Profil</title>
+  <style>
+    body {
+      font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+      background-color: #f5f5f5;
+      margin: 0;
+      padding: 0;
+    }
+    .grid-container {
+      display: grid;
+      grid-template-areas:
+        "header header header"
+        "sidebar1 article sidebar2"
+        "footer footer footer";
+      grid-template-columns: 1fr 2fr 1fr;
+      gap: 20px;
+      padding: 20px;
+    }
+    header {
+      grid-area: header;
+      background: #8d6e63;
+      color: white;
+      padding: 15px;
+      text-align: center;
+      border-radius: 10px;
+    }
+    header nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 10px 0 0;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+    }
+    header nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    header nav ul li a.active {
+      text-decoration: underline;
+    }
+    .sidebar {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .sidebar1 { grid-area: sidebar1; }
+    .sidebar2 { grid-area: sidebar2; }
+    .article {
+      grid-area: article;
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .profil-foto {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 50%; /* bikin bulat */
+      display: block;
+      margin: 10px auto 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    }
+    footer {
+      grid-area: footer;
+      text-align: center;
+      background: #8d6e63;
+      color: white;
+      padding: 10px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="grid-container">
+    <header>
+      <h1>Profil Pemilik</h1>
+      <p>Kenali lebih dekat pemilik Toko Sembako Murah</p>
+      <nav>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="produk.html">Produk</a></li>
+          <li><a href="profil.html" class="active">Profil</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <aside class="sidebar sidebar1">
+      <h2>Informasi</h2>
+      <ul>
+        <li>Nama: Winanda Safitri</li>
+        <li>Alamat: Jl. Adam Hanafi No.123</li>
+        <li>No. HP: 0878-3775-0805</li>
+        <li>Email: winanda@gmail.com</li>
+      </ul>
+    </aside>
+
+    <main class="article">
+      <h2>Tentang Saya</h2>
+      <img src="WhatsApp Image 2025-08-26 at 12.05.34_38bd77ec.jpg" alt="Foto Profil" class="profil-foto" />
+      <p>Saya adalah pemilik Toko Sembako Murah yang berdiri sejak tahun 2010. Dengan pengalaman dalam bidang perdagangan, saya berkomitmen menyediakan kebutuhan pokok yang lengkap, berkualitas, dan terjangkau.</p>
+      <p>Toko ini bukan hanya usaha, tapi juga cara saya membantu masyarakat sekitar agar lebih mudah mendapatkan bahan pokok dengan harga bersahabat.</p>
+    </main>
+
+    <aside class="sidebar sidebar2">
+      <h2>Hobi & Kegiatan</h2>
+      <p>Selain mengelola toko, saya hobi memasak, membaca buku motivasi, dan mengikuti pelatihan kewirausahaan.</p>
+    </aside>
+
+    <footer>
+      <p>&copy; 2025 Toko Sembako Murah</p>
+    </footer>
+  </div>
+</body>
+</html>
